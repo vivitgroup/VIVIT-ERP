@@ -1,0 +1,5 @@
+source_repository=vivitgroup/VIVIT-30
+source_branch=feat/vivito-internal-100
+source_commit=12057d5b73924357ce45bdd196d9125fb178565a
+source_tree=4266ad523486e7987ec492a051df4287645213c8
+purpose=VIVIT ERP production migration manifest
